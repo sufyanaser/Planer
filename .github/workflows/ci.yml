@@ -1,6 +1,7 @@
 name: Planer CI
 
 on:
+  workflow_dispatch:
   push:
     branches: [develop, main]
   pull_request:
@@ -8,6 +9,10 @@ on:
 
 permissions:
   contents: read
+
+concurrency:
+  group: planer-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   quality:

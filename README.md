@@ -1,6 +1,17 @@
 # Planer
 
-Planer is a fast, local-first visual planning workspace for Windows. It combines a focused desktop shell with the Excalidraw canvas engine and a project model that supports multiple boards.
+Planer is a fast, local-first visual planning workspace for Windows. Open, draw, connect, organize, explain, and export without an account or cloud dependency.
+
+> **Status:** `0.1.0` baseline. Active development happens on `develop`; stable desktop releases are promoted to `main` after verification.
+
+## Highlights
+
+- Infinite canvas powered by the Excalidraw engine.
+- Multiple boards inside one visual-planning project.
+- Local IndexedDB persistence with automatic saving.
+- `.planer` and `.excalidraw` exports.
+- Light and dark appearance modes.
+- Native Windows packaging through Tauri v2.
 
 ## Stack
 
@@ -42,3 +53,8 @@ See [`docs/PLANER_PRODUCT_BLUEPRINT_V1.md`](docs/PLANER_PRODUCT_BLUEPRINT_V1.md)
 ## License
 
 Planer licensing is pending a project-owner decision. Legacy draw.io licensing and citation files were removed with the legacy scaffold.
+
+## Security and conduct
+
+- Report vulnerabilities privately using [GitHub Security Advisories](../../security/advisories/new).
+- Participation is governed by the [Code of Conduct](CODE_OF_CONDUCT.md).
