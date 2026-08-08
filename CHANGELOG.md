@@ -14,6 +14,7 @@ All notable changes to Planer are documented here.
 - Light and dark appearance support.
 - `.planer` and `.excalidraw` JSON exports.
 - Windows CI workflow for lint, web build, and Tauri installer artifacts.
+- Manual CI dispatch, concurrency protection, and repository governance documents.
 
 ### Removed
 
