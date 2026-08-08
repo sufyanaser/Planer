@@ -15,6 +15,8 @@ All notable changes to Planer are documented here.
 - `.planer` and `.excalidraw` JSON exports.
 - Windows CI workflow for lint, web build, and Tauri installer artifacts.
 - Manual CI dispatch, concurrency protection, and repository governance documents.
+- Automated version consistency validation across npm, Tauri, and Cargo metadata.
+- GitHub Release publishing with attached Windows NSIS and MSI installers.
 
 ### Removed
 
