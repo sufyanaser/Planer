@@ -1,14 +1,25 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-We only accept security reports against the latest version in this repo or the version deployed to app.diagrams.net, if different.
+Planer is currently in its initial development phase. Security fixes are applied to the latest published version only.
 
-## Reporting a Vulnerability
+| Version | Supported |
+| --- | --- |
+| 0.1.x | Yes |
+| Earlier versions | No |
 
-Report at https://huntr.dev/bounties/disclose?target=https%3A%2F%2Fgithub.com%2Fjgraph%2Fdrawio&validSearch=true. There is a bug bounty program in place there.
+## Reporting a vulnerability
 
-## Out of scope
+Please do not disclose suspected vulnerabilities in public issues or discussions.
 
-- Issues relating to the PlantUML integration.
-- Issues relating to the www.drawio.com web site.
+Use the repository's **Security** tab to open a private vulnerability report through GitHub Security Advisories. Include:
+
+- the affected Planer version;
+- operating system and architecture;
+- clear reproduction steps;
+- the expected and observed behavior;
+- impact and any suggested mitigation;
+- supporting logs, screenshots, or proof of concept where appropriate.
+
+The maintainer will acknowledge a complete report as soon as practical, assess its impact, and coordinate remediation and disclosure. Do not access data that is not yours, degrade services, or perform destructive testing while investigating.

@@ -1,6 +1,6 @@
 # Planer — Product Blueprint V1
 
-Status: Planning / Pre-Prototype
+Status: Implementation / V0.1 baseline
 Branch: `develop`
 
 ## 1. Product Definition
@@ -388,11 +388,11 @@ The implementation must follow these gates:
 2. Architecture Blueprint — complete
 3. Information Architecture — complete
 4. Wireframe — complete
-5. Visual Mockup / Prototype — pending approval
-6. AppShell implementation — blocked until prototype approval
-7. Data + project/board CRUD
-8. Local persistence
-9. Canvas integration
+5. Visual Mockup / Prototype — approved
+6. AppShell implementation — complete for V0.1 baseline
+7. Data + project/board CRUD — baseline complete
+8. Local persistence — IndexedDB baseline complete
+9. Canvas integration — baseline complete
 10. Export
 11. CI / build stabilization
 12. Packaging
@@ -408,17 +408,10 @@ No production implementation should begin before the visual prototype is explici
 
 ## 17. Next Required Step
 
-Create the Visual Mockup / Prototype for the following two screens only:
+Stabilize the V0.1 desktop baseline on Windows:
 
-1. Home / Project Launcher
-2. Main Workspace / Canvas
-
-The prototype must validate:
-- information hierarchy
-- canvas dominance
-- toolbar density
-- board navigation
-- contextual properties
-- overall visual language
-
-No feature expansion before this prototype is approved.
+1. Run the Windows installer workflow.
+2. Install and launch the generated package.
+3. Verify project creation, board CRUD, autosave, reopen, and canvas editing.
+4. Confirm `.planer` and `.excalidraw` exports.
+5. Address only baseline defects before adding advanced planning features.
