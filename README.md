@@ -244,7 +244,7 @@ V1 does not include accounts, cloud sync, team workspaces, real-time collaborati
 
 ## Contributing and security
 
-Planer is still in foundational development. Discuss large features in an issue before implementation, keep changes focused, and report the validation commands used.
+Planer is still in foundational development. Discuss large features in an issue before implementation, keep changes focused, and report the validation commands used. See [CONTRIBUTING.md](CONTRIBUTING.md) for the branch, validation, and UI evidence requirements.
 
 Do not report security vulnerabilities in a public issue. Use [GitHub private vulnerability reporting](https://github.com/sufyanaser/Planer/security/advisories/new).
 
